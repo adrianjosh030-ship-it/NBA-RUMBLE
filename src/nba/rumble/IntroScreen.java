@@ -20,6 +20,7 @@ public class IntroScreen extends javax.swing.JFrame {
      */
     public IntroScreen() {
         initComponents();
+        Music.getInstance().forcePlay(Music.Track.LOOP);
         //to make it fullscreen 
         setExtendedState(JFrame.MAXIMIZED_BOTH);
         ImageIcon pic = new ImageIcon(getClass().getResource("/Backgrounds//introscreen.gif"));

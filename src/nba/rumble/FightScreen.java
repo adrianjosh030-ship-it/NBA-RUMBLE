@@ -30,7 +30,8 @@ public class FightScreen extends javax.swing.JFrame {
     
     public FightScreen(Character p1, Character p2, boolean isPVE, String botDifficulty){
         initComponents();
-        
+        Music.getInstance().stop();
+        Music.getInstance().forcePlay(Music.Track.FIGHT);
         this.player1Character = p1;
         this.player2Character = p2;
         this.isPVE = isPVE; // Save the mode so the rest of the class can use it

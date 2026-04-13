@@ -18,10 +18,25 @@ public class MenuScreen extends javax.swing.JFrame {
      */
     public MenuScreen() {
         initComponents();
-        
+        Music.getInstance().stop();
+        Music.getInstance().forcePlay(Music.Track.MENU);
         ImageIcon menuScreen = new ImageIcon(getClass().getResource("/Backgrounds/mainmenu.png"));
         Image menuscreen = menuScreen.getImage().getScaledInstance(lblMenuScreen.getWidth(), lblMenuScreen.getHeight(), Image.SCALE_DEFAULT);
         lblMenuScreen.setIcon(new ImageIcon(menuscreen)); 
+         btnPVP.setOpaque(false);
+        btnPVP.setContentAreaFilled(false);
+        btnPVP.setBorderPainted(false);
+        btnPVP.setFocusPainted(false);
+
+        btnPVE.setOpaque(false);
+        btnPVE.setContentAreaFilled(false);
+        btnPVE.setBorderPainted(false);
+        btnPVE.setFocusPainted(false);
+
+        btnArcade.setOpaque(false);
+        btnArcade.setContentAreaFilled(false);
+        btnArcade.setBorderPainted(false);
+        btnArcade.setFocusPainted(false);
     }
 
     /**
